@@ -8,12 +8,12 @@ interface NavLink {
 }
 
 const NAV_LINKS: NavLink[] = [
-  { label: "Inicio",       href: "/" },
-  { label: "El Colegio",   href: "/colegio" },
-  { label: "Vida Escolar", href: "/vida-escolar" },
-  { label: "Comunidad",    href: "/comunidad" },
-  { label: "Información",  href: "/informacion" },
-  { label: "Contacto",     href: "/contacto" },
+  { label: "Inicio",       href: "#inicio" },
+  { label: "El Colegio",   href: "#colegio" },
+  { label: "Vida Escolar", href: "#calendario" },
+  { label: "Comunidad",    href: "#comunidad" },
+  { label: "Información",  href: "#contacto" },
+  { label: "Contacto",     href: "#contacto" },
 ];
 
 export default function Header(): React.JSX.Element {
@@ -42,7 +42,7 @@ export default function Header(): React.JSX.Element {
         <div className="flex items-center justify-between h-16 md:h-20">
 
           {/* Logo */}
-          <a href="/" className="flex-shrink-0">
+          <a href="#inicio" className="flex-shrink-0">
             <img
               src="https://www.colegiosanluisdealba.cl/wp-content/uploads/2026/02/Logo-SLA-30-anos-02-1024x701.png"
               alt="Colegio San Luis de Alba"
@@ -54,7 +54,7 @@ export default function Header(): React.JSX.Element {
           <nav className="hidden lg:flex items-center gap-1">
             {NAV_LINKS.map((link) => (
               <a
-                key={link.href}
+                key={link.label}
                 href={link.href}
                 className={`px-3 py-2 rounded-lg text-sm font-medium transition-colors duration-200 ${
                   scrolled
@@ -70,7 +70,7 @@ export default function Header(): React.JSX.Element {
           {/* CTAs escritorio */}
           <div className="hidden lg:flex items-center gap-3">
             <a
-              href="/infoalumnos"
+              href="#contacto"
               className={`px-3 py-2 rounded-lg text-sm font-medium border transition-colors duration-200 ${
                 scrolled
                   ? "border-[#3A9E5F] text-[#3A9E5F] hover:bg-green-50"
@@ -80,7 +80,7 @@ export default function Header(): React.JSX.Element {
               InfoAlumnos
             </a>
             <a
-              href="/admision"
+              href="#contacto"
               className="px-4 py-2 rounded-lg text-sm font-bold text-white transition-all duration-200 hover:scale-105 active:scale-95"
               style={{ background: "#1A5FA8" }}
             >
@@ -114,7 +114,7 @@ export default function Header(): React.JSX.Element {
           <div className="px-4 py-3 space-y-1">
             {NAV_LINKS.map((link) => (
               <a
-                key={link.href}
+                key={link.label}
                 href={link.href}
                 className="block px-3 py-2 rounded-lg text-sm font-medium text-gray-700 hover:text-[#1A5FA8] hover:bg-blue-50 transition-colors"
                 onClick={() => setMenuOpen(false)}
@@ -124,15 +124,17 @@ export default function Header(): React.JSX.Element {
             ))}
             <div className="pt-3 border-t border-gray-100 flex flex-col gap-2">
               <a
-                href="/infoalumnos"
+                href="#contacto"
                 className="block px-3 py-2 rounded-lg text-sm font-medium text-center border border-[#3A9E5F] text-[#3A9E5F]"
+                onClick={() => setMenuOpen(false)}
               >
                 InfoAlumnos
               </a>
               <a
-                href="/admision"
+                href="#contacto"
                 className="block px-3 py-2 rounded-lg text-sm font-bold text-center text-white"
                 style={{ background: "#1A5FA8" }}
+                onClick={() => setMenuOpen(false)}
               >
                 Admisión 2027
               </a>

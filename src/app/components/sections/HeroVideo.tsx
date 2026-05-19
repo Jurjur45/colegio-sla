@@ -70,14 +70,14 @@ export default function HeroVideo({ videoSrc, posterSrc }: HeroVideoProps): Reac
         {/* CTAs */}
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
           <a
-            href="/admision"
+            href="#contacto"
             className="px-8 py-4 rounded-xl text-base font-bold transition-all duration-200 hover:scale-105 active:scale-95 shadow-lg"
             style={{ background: "#F5B800", color: "#0F1923" }}
           >
             Admisión 2027
           </a>
           <a
-            href="/colegio"
+            href="#colegio"
             className="px-8 py-4 rounded-xl text-base font-semibold transition-all duration-200 hover:scale-105 active:scale-95"
             style={{ background: "rgba(255,255,255,0.12)", border: "1.5px solid rgba(255,255,255,0.6)", color: "#fff" }}
           >

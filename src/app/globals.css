@@ -4,3 +4,12 @@
   --font-sans: var(--font-nunito);
   --font-display: var(--font-plus-jakarta);
 }
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Compensa el header fijo al navegar a un anchor */
+[id] {
+  scroll-margin-top: 80px;
+}

@@ -11,12 +11,12 @@ export default function HomePage() {
   return (
     <main className="min-h-screen flex flex-col w-full overflow-x-hidden">
       <Header />
-      <HeroVideo />
-      <NewsSection />
-      <CalendarSection />
-      <PilarsSection />
-      <CommunitySection />
-      <ContactCTA />
+      <div id="inicio"><HeroVideo /></div>
+      <div id="noticias"><NewsSection /></div>
+      <div id="calendario"><CalendarSection /></div>
+      <div id="colegio"><PilarsSection /></div>
+      <div id="comunidad"><CommunitySection /></div>
+      <div id="contacto"><ContactCTA /></div>
       <Footer />
     </main>
   );

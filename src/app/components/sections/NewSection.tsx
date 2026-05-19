@@ -126,7 +126,7 @@ function NewsCard({ item }: NewsCardProps): React.JSX.Element {
         </p>
 
         <a
-          href={`/noticias/${item.slug}`}
+          href="#noticias"
           className="self-start mt-1 inline-flex items-center gap-2 text-sm font-semibold transition-colors duration-200"
           style={{ color: "#1A5FA8" }}
           aria-label={`Leer noticia: ${item.title}`}
@@ -169,7 +169,7 @@ export default function NewsSection({ news = SAMPLE_NEWS }: NewsSectionProps): R
           </div>
 
           <a
-            href="/noticias"
+            href="#noticias"
             className="inline-flex items-center gap-2 text-sm font-semibold px-5 py-2.5 rounded-xl border transition-all duration-200 hover:scale-105 active:scale-95 self-start sm:self-auto"
             style={{ border: "1.5px solid #1A5FA8", color: "#1A5FA8" }}
           >

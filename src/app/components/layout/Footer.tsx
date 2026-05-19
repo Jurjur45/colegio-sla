@@ -1,8 +1,6 @@
 'use client';
 // src/components/layout/Footer.tsx
 
-// ─── Tipos ────────────────────────────────────────────────────────────────────
-
 interface FooterLink {
   label: string;
   href: string;
@@ -20,28 +18,26 @@ interface SocialIcon {
   ariaLabel: string;
 }
 
-// ─── Datos ────────────────────────────────────────────────────────────────────
-
 const FOOTER_COLUMNS: FooterColumn[] = [
   {
     title: "Navegación",
     links: [
-      { label: "Inicio",       href: "/" },
-      { label: "El Colegio",   href: "/colegio" },
-      { label: "Vida Escolar", href: "/vida-escolar" },
-      { label: "Comunidad",    href: "/comunidad" },
-      { label: "Información",  href: "/informacion" },
-      { label: "Contacto",     href: "/contacto" },
+      { label: "Inicio",       href: "#inicio" },
+      { label: "El Colegio",   href: "#colegio" },
+      { label: "Vida Escolar", href: "#calendario" },
+      { label: "Comunidad",    href: "#comunidad" },
+      { label: "Información",  href: "#contacto" },
+      { label: "Contacto",     href: "#contacto" },
     ],
   },
   {
     title: "Accesos",
     links: [
-      { label: "Admisión 2027",      href: "/admision" },
-      { label: "InfoAlumnos",        href: "/infoalumnos" },
-      { label: "Pago WebPay",        href: "/webpay" },
-      { label: "Calendario familia", href: "/calendario" },
-      { label: "Uniforma",           href: "/uniforma" },
+      { label: "Admisión 2027",      href: "#contacto" },
+      { label: "InfoAlumnos",        href: "#contacto" },
+      { label: "Pago WebPay",        href: "#contacto" },
+      { label: "Calendario escolar", href: "#calendario" },
+      { label: "Noticias",           href: "#noticias" },
     ],
   },
 ];
@@ -62,18 +58,16 @@ const SOCIAL_ICONS: SocialIcon[] = [
   {
     name: "YouTube",
     icon: "ti-brand-youtube",
-    href: "#",
+    href: "https://www.youtube.com/@colegiosla",
     ariaLabel: "YouTube",
   },
 ];
 
 const LEGAL_LINKS: FooterLink[] = [
-  { label: "Privacidad", href: "/privacidad" },
-  { label: "Términos",   href: "/terminos" },
-  { label: "Créditos",   href: "/creditos" },
+  { label: "Privacidad", href: "#contacto" },
+  { label: "Términos",   href: "#contacto" },
+  { label: "Créditos",   href: "#contacto" },
 ];
-
-// ─── Componente ───────────────────────────────────────────────────────────────
 
 export default function Footer(): React.JSX.Element {
   const currentYear = new Date().getFullYear();
@@ -143,7 +137,7 @@ export default function Footer(): React.JSX.Element {
               </p>
               <ul className="flex flex-col gap-2.5">
                 {column.links.map((link) => (
-                  <li key={link.href}>
+                  <li key={link.label}>
                     <a
                       href={link.href}
                       className="text-sm transition-colors duration-150 hover:text-[#6ED99A]"
@@ -167,7 +161,7 @@ export default function Footer(): React.JSX.Element {
           <div className="flex gap-4">
             {LEGAL_LINKS.map((link) => (
               <a
-                key={link.href}
+                key={link.label}
                 href={link.href}
                 className="transition-colors duration-150 hover:text-white/70"
                 style={{ color: "inherit" }}

@@ -330,7 +330,7 @@ export default function CalendarSection({ events = SAMPLE_EVENTS }: CalendarSect
 
             {/* Enlace al calendario completo */}
             <a
-              href="/vida-escolar#calendario"
+              href="#calendario"
               className="self-start inline-flex items-center gap-2 text-sm font-semibold mt-2 transition-colors"
               style={{ color: "#1A5FA8" }}
             >
